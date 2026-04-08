@@ -1,0 +1,71 @@
+{
+  "name": "cost-analysis-demo",
+  "version": "1.0.0",
+  "description": "현대모비스 견적서 분석 시스템 UX 데모",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@fortune-sheet/core": "^1.0.4",
+    "@fortune-sheet/react": "^1.0.4",
+    "@handsontable/react": "^16.2.0",
+    "@mui/icons-material": "^5.15.0",
+    "@mui/material": "^5.15.0",
+    "@reduxjs/toolkit": "^2.0.0",
+    "@types/d3-force": "^3.0.10",
+    "axios": "^1.14.0",
+    "d3-array": "^3.2.4",
+    "d3-force-3d": "^3.0.6",
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "decimal.js-light": "^2.5.1",
+    "handsontable": "^17.0.0",
+    "luckysheet": "^2.1.13",
+    "react": "^18.2.0",
+    "react-datasheet-grid": "^4.11.6",
+    "react-dom": "^18.2.0",
+    "react-force-graph": "^1.48.2",
+    "react-hook-form": "^7.49.0",
+    "react-redux": "^9.0.0",
+    "react-router-dom": "^6.20.0",
+    "react-spreadsheet": "^0.10.1",
+    "recharts": "^2.10.0",
+    "web-vitals": "^5.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "ajv": "^8.18.0",
+    "gh-pages": "^6.3.0",
+    "react-scripts": "^5.0.1",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "deploy": "npm run build && gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "homepage": "https://navynam.github.io/COST_ANALYSIS"
+}

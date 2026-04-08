@@ -1,0 +1,195 @@
+/* AnalysisPage CSS Module — layout only */
+
+.headerBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+}
+
+.featureButtons {
+  display: flex;
+}
+
+.stepNavigation {
+  display: flex;
+  align-items: center;
+}
+
+.infoCards {
+  display: flex;
+}
+
+.tabBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statusRow {
+  display: flex;
+}
+
+.statusItem {
+  display: flex;
+  align-items: center;
+}
+
+.groupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.groupHeaderLeft {
+  display: flex;
+  align-items: center;
+}
+
+.groupIcon {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.groupHeaderRight {
+  display: flex;
+  align-items: center;
+}
+
+.cellClickable {
+  cursor: pointer;
+}
+
+.cellName {
+  cursor: pointer;
+}
+
+.amountBox {
+  display: flex;
+  align-items: center;
+}
+
+.calculationHint {
+  cursor: pointer;
+}
+
+.summaryIcon {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.barContainer {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.listGroupHeader {
+  display: flex;
+  align-items: center;
+}
+
+.relationContainer {
+  display: flex;
+  align-items: flex-start;
+}
+
+.detailPanelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.detailStatusBadge {
+  display: inline-block;
+  border-radius: 4px;
+}
+
+.confidenceBarBg {
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.confidenceBarFill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+.calcPopover {
+  max-width: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.calcDetailRow {
+  display: flex;
+  align-items: center;
+}
+
+.calcResultBox {
+  border-radius: 6px;
+  text-align: center;
+}
+
+.calcFooterGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.calcConfBar {
+  display: flex;
+  align-items: center;
+}
+
+.calcConfBarBg {
+  width: 40px;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.calcCloseText {
+  text-align: center;
+  cursor: pointer;
+}
+
+.calcCloseText:hover {
+  text-decoration: underline;
+}
+
+.noteDialogTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.noteDialogTitleLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

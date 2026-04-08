@@ -1,0 +1,20 @@
+/* HistoryPage CSS Module — layout only */
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tabs {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filterRow {
+  /* placeholder for filter section */
+}
+
+.readAllRow {
+  display: flex;
+  justify-content: flex-end;
+}

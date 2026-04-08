@@ -1,0 +1,192 @@
+/* ── ParsingCardPage CSS Module ──
+   레이아웃/구조 스타일만 추출. fontSize/fontWeight/color는 MUI sx에서 관리 */
+
+/* 루트 컨테이너 */
+.root {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 112px);
+  overflow: hidden;
+}
+
+/* 드래그 오버레이 */
+.dragOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  background-color: rgba(0, 100, 255, 0.06);
+  border: 3px dashed #0064ff;
+}
+
+/* 상단 컨트롤 패널 */
+.controlPanel {
+  flex-shrink: 0;
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #f2f4f6;
+  overflow: hidden;
+}
+
+/* 툴바 행 */
+.toolbar {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f2f4f6;
+}
+
+/* 상태 필터 행 */
+.statusFilterRow {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 상태 필터 칩 */
+.statusChip {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.15s;
+  border-radius: 20px;
+}
+
+/* 파일 그리드 (스크롤 영역) */
+.fileGrid {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* 빈 상태 */
+.emptyState {
+  text-align: center;
+  background-color: white;
+  border-radius: 16px;
+  border: 1px solid #f2f4f6;
+}
+
+/* ── FileCard ── */
+.fileCard {
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease;
+  border: 1px solid #f2f4f6;
+  border-radius: 16px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.fileCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  border-color: #0064ff;
+}
+
+/* 카드 헤더 */
+.cardHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardBadgeRow {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.cardFileName {
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  letter-spacing: -0.3px;
+}
+
+/* 카드 정보 행 */
+.cardInfoRow {
+  display: flex;
+  align-items: center;
+}
+
+/* 추출 중 */
+.extractingBox {
+  background-color: #f9fafb;
+  border-radius: 12px;
+}
+
+.extractingHeader {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* 추출 완료 */
+.completedBox {
+  background-color: #f0fdf4;
+  border-radius: 10px;
+  border: 1px solid #dcfce7;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+}
+
+.statItem {
+  text-align: center;
+  flex: 1;
+}
+
+.categoryRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* 대기 */
+.pendingBox {
+  background-color: #f9fafb;
+  border-radius: 10px;
+  border: 1px solid #e5e8eb;
+}
+
+/* 실패 */
+.failedBox {
+  background-color: #fff5f5;
+  border-radius: 10px;
+  border: 1px solid #fee2e2;
+}
+
+.failedMessage {
+  line-height: 1.4;
+  background-color: #fee2e2;
+  border-radius: 8px;
+}
+
+/* 버튼 영역 */
+.buttonRow {
+  display: flex;
+}
+
+/* 노트 버튼 */
+.noteBtn {
+  text-transform: none;
+  border-radius: 8px;
+  min-width: 120px;
+  white-space: nowrap;
+}
+
+/* 액션 버튼 */
+.actionBtn {
+  text-transform: none;
+  border-radius: 12px;
+  box-shadow: none;
+  letter-spacing: -0.3px;
+}

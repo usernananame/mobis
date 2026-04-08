@@ -1,0 +1,28 @@
+# Backend
+back-end-main/bin/
+back-end-main/build/
+back-end-main/.gradle/
+back-end-main/.env
+back-end-main/*.class
+back-end-main/*.jar
+
+# Frontend
+front-end-ui-v2-enhanced/node_modules/
+front-end-ui-v2-enhanced/build/
+front-end-ui-v2-enhanced/coverage/
+front-end-ui-v2-enhanced/.env.local
+front-end-ui-v2-enhanced/.env.development.local
+front-end-ui-v2-enhanced/.env.test.local
+front-end-ui-v2-enhanced/.env.production.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

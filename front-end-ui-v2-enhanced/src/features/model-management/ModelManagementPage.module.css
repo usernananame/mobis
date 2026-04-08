@@ -1,0 +1,150 @@
+/* ModelManagementPage CSS Module — layout only */
+
+.pageRoot {
+  height: calc(100vh - 112px);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+}
+
+.tabContent {
+  flex: 1;
+  overflow: hidden;
+}
+
+.formulaList {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: auto;
+}
+
+.formulaCard {
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  transition: box-shadow 0.2s;
+}
+
+.formulaCard:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.formulaHeader {
+  display: flex;
+  align-items: center;
+}
+
+.expressionBox {
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.variableChips {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.departmentRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.actionButtons {
+  display: flex;
+}
+
+.changeRequestScroll {
+  height: 100%;
+  overflow: auto;
+}
+
+.filterRow {
+  display: flex;
+}
+
+.filterCard {
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filterCard:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.emptyState {
+  text-align: center;
+  border-radius: 8px;
+}
+
+.requestList {
+  display: flex;
+  flex-direction: column;
+}
+
+.requestCard {
+  border-radius: 8px;
+}
+
+.requestHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.requestUserInfo {
+  display: flex;
+  align-items: center;
+}
+
+.requestMeta {
+  display: flex;
+  align-items: center;
+}
+
+.diffBlock {
+  border-radius: 6px;
+}
+
+.userMenuHeader {
+  border-bottom: 1px solid #eee;
+}
+
+.userMenuItem {
+  display: flex;
+  align-items: center;
+}
+
+.dialogColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.dialogRow {
+  display: flex;
+}
+
+.deptCheckboxes {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.reviewDiffBox {
+  border-radius: 6px;
+  border: 1px solid #eee;
+}

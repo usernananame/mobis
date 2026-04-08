@@ -1,0 +1,117 @@
+/* QuotationComparisonPage CSS Module — layout only */
+
+.dialogTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pointerRow {
+  cursor: pointer;
+}
+
+.step2Header {
+  display: flex;
+  align-items: center;
+}
+
+.quotationLabel {
+  display: flex;
+  align-items: center;
+}
+
+.hintBlock {
+  display: block;
+}
+
+.step3Header {
+  display: flex;
+  align-items: center;
+}
+
+.costSummaryPaper {
+  border-radius: 16px;
+}
+
+.materialHeaderBg {
+  border-radius: 8px 8px 0 0;
+}
+
+.diffChip {
+  cursor: pointer;
+}
+
+.diffChip:hover {
+  transform: scale(1.1);
+}
+
+.processHeaderBg {
+  border-radius: 8px 8px 0 0;
+}
+
+.analysisPaper {
+  border-radius: 16px;
+}
+
+.listReset {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.missingDataList {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.popoverPaper {
+  max-width: 500px;
+  border-radius: 12px;
+  border: 1px solid #e5e5e7;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.popoverHeader {
+  display: flex;
+  align-items: center;
+}
+
+.popoverCalcCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.popoverVendorRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popoverDiffTitle {
+  display: flex;
+  align-items: center;
+}
+
+.popoverCloseText {
+  text-align: center;
+  cursor: pointer;
+}
+
+.popoverCloseText:hover {
+  text-decoration: underline;
+}
+
+.vendorBoxMin {
+  border-radius: 8px;
+  border: 2px solid #1976d2;
+}
+
+.vendorBoxMax {
+  border-radius: 8px;
+  border: 2px solid #f44336;
+}
+
+.vendorBoxNeutral {
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+}
