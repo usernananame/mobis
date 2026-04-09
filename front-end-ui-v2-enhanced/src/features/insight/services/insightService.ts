@@ -1,6 +1,17 @@
 /**
  * @fileoverview 인사이트 서비스 레이어
  * @description AI 대화 세션 및 메시지 처리 로직을 hooks에서 분리
+ *
+ * [변경 이력]
+ * - 기존: API 엔드포인트 경로가 /insights/sessions (복수형, 오류)
+ * - 변경: /insight/sessions (단수형)으로 수정하여 백엔드 InsightController 경로와 일치
+ *
+ * 백엔드 API 엔드포인트:
+ *   GET    /api/v1/insight/sessions                     → 세션 목록 조회
+ *   POST   /api/v1/insight/sessions                     → 새 세션 생성
+ *   POST   /api/v1/insight/sessions/{id}/messages       → AI 메시지 전송
+ *   POST   /api/v1/insight/sessions/{id}/chat           → SSE 스트리밍 (향후 연동)
+ *   DELETE /api/v1/insight/sessions/{id}                → 세션 삭제
  */
 
 import apiClient from '../../../shared/api/apiClient';
@@ -65,19 +76,19 @@ export const addMessageToSession = (
 
 /** 세션 목록 API 조회 */
 export const fetchSessionsApi = async (): Promise<Session[]> => {
-  const res = await apiClient.get('/insights/sessions');
+  const res = await apiClient.get('/insight/sessions');
   return res.data.data || res.data;
 };
 
 /** 세션 생성 API */
 export const createSessionApi = async (): Promise<Session> => {
-  const res = await apiClient.post('/insights/sessions');
+  const res = await apiClient.post('/insight/sessions');
   return res.data.data || res.data;
 };
 
 /** AI 메시지 전송 API */
 export const sendMessageApi = async (sessionId: string, content: string): Promise<Message> => {
-  const res = await apiClient.post(`/insights/sessions/${sessionId}/messages`, { content });
+  const res = await apiClient.post(`/insight/sessions/${sessionId}/messages`, { content });
   return res.data.data || res.data;
 };
 

@@ -51,6 +51,15 @@ public class NotificationService {
         notificationRepository.save(n);
     }
 
+    /**
+     * [신규 추가] 사용자별 활동 이력 조회
+     * - NotificationController.activities()에서 호출
+     * - 최신순 정렬, 페이징 지원
+     */
+    public Page<ActivityLog> activities(Long userId, Pageable pageable) {
+        return activityLogRepository.findByUser_IdOrderByCreatedAtDesc(userId, pageable);
+    }
+
     // ── 내부 전송 helper (다른 서비스에서 호출) ───────────────────────────────
 
     @Transactional

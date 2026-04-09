@@ -1,6 +1,16 @@
 /**
  * @fileoverview 모델 관리 서비스 레이어
  * @description 수식 데이터의 localStorage 접근 및 데이터 변환 로직
+ *
+ * [변경 이력]
+ * - 기존: API 엔드포인트 경로가 /models/formulas (잘못된 경로)
+ * - 변경: /formulas 로 수정하여 백엔드 CostModelController 경로(/api/v1/formulas)와 일치
+ *
+ * 백엔드 API 엔드포인트:
+ *   GET    /api/v1/formulas       → 수식 목록 조회
+ *   POST   /api/v1/formulas       → 수식 생성 (ADMIN)
+ *   PUT    /api/v1/formulas/{id}  → 수식 수정 (ADMIN)
+ *   DELETE /api/v1/formulas/{id}  → 수식 삭제 (ADMIN, 시스템 수식 제외)
  */
 
 import apiClient from '../../../shared/api/apiClient';
@@ -97,25 +107,25 @@ export const generateFormulaId = (): string => {
 
 /** 수식 목록 API 조회 */
 export const fetchFormulasApi = async (): Promise<Formula[]> => {
-  const res = await apiClient.get('/models/formulas');
+  const res = await apiClient.get('/formulas');
   return res.data.data || res.data;
 };
 
 /** 수식 생성 API */
 export const createFormulaApi = async (formula: Omit<Formula, 'id'>): Promise<Formula> => {
-  const res = await apiClient.post('/models/formulas', formula);
+  const res = await apiClient.post('/formulas', formula);
   return res.data.data || res.data;
 };
 
 /** 수식 수정 API */
 export const updateFormulaApi = async (id: string, formula: Partial<Formula>): Promise<Formula> => {
-  const res = await apiClient.put(`/models/formulas/${id}`, formula);
+  const res = await apiClient.put(`/formulas/${id}`, formula);
   return res.data.data || res.data;
 };
 
 /** 수식 삭제 API */
 export const deleteFormulaApi = async (id: string): Promise<void> => {
-  await apiClient.delete(`/models/formulas/${id}`);
+  await apiClient.delete(`/formulas/${id}`);
 };
 
 // ── 통합 함수 ──

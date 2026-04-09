@@ -37,15 +37,12 @@ import {
   Box, Card, CardContent, Typography, Grid, Paper, Chip, ToggleButtonGroup, ToggleButton, Button,
 } from '@mui/material';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
-import {
-  summaryCards, workItems, verificationStatus, actionAlerts,
-} from './data/dashboardData';
 import { useDashboardPage } from './hooks/useDashboardPage';
 import styles from './DashboardPage.module.css';
 
 const DashboardPage: React.FC = () => {
   // 🎛️ 대시보드 상태 관리 (페이지 네비게이션, 기간 필터)
-  const { navigate, period, setPeriod } = useDashboardPage();
+  const { navigate, period, setPeriod, summaryCards, workItems, verificationStatus, actionAlerts } = useDashboardPage();
 
   return (
     <Box sx={{ p: 3 }}>

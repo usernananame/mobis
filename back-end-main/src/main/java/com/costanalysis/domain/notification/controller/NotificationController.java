@@ -1,6 +1,7 @@
 package com.costanalysis.domain.notification.controller;
 
 import com.costanalysis.domain.notification.dto.NotificationResponse;
+import com.costanalysis.domain.notification.entity.ActivityLog;
 import com.costanalysis.domain.notification.service.NotificationService;
 import com.costanalysis.global.response.ApiResponse;
 import com.costanalysis.global.security.JwtTokenProvider;
@@ -40,6 +41,20 @@ public class NotificationController {
     @GetMapping("/unread-count")
     public ResponseEntity<ApiResponse<Map<String, Long>>> unreadCount(HttpServletRequest req) {
         return ResponseEntity.ok(ApiResponse.ok(notificationService.unreadCount(userId(req))));
+    }
+
+    /**
+     * [신규 추가] 활동 이력 목록 API
+     * - 프론트엔드 History 페이지에서 사용자의 활동 이력을 조회할 때 호출
+     * - ActivityLogRepository.findByUser_IdOrderByCreatedAtDesc() 활용
+     * - 기존에는 ActivityLog 엔티티/리포지토리만 존재하고 API 엔드포인트가 없었음
+     */
+    @Operation(summary = "활동 이력 목록")
+    @GetMapping("/activities")
+    public ResponseEntity<ApiResponse<Page<ActivityLog>>> activities(
+            HttpServletRequest req,
+            @PageableDefault(size = 20, sort = "createdAt", direction = Sort.Direction.DESC) Pageable pageable) {
+        return ResponseEntity.ok(ApiResponse.ok(notificationService.activities(userId(req), pageable)));
     }
 
     @Operation(summary = "전체 읽음 처리")

@@ -28,6 +28,8 @@
  */
 
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import apiClient from '../../shared/api/apiClient';
+import { USE_API } from '../../shared/api/config';
 
 // 📋 인증 상태 인터페이스
 interface AuthState {
@@ -86,10 +88,14 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
 
   // 🚪 로그아웃 처리 함수
   const logout = () => {
+    if (USE_API) {
+      apiClient.post('/auth/logout').catch(() => {});       // 서버 세션 무효화 (실패해도 무시)
+    }
     setState({ isAuthenticated: false, user: null });       // 인증 상태 초기화
     setIsOtpVerified(false);                               // OTP 상태 초기화
     localStorage.removeItem('auth');                        // 저장된 인증 정보 삭제
     localStorage.removeItem('otpVerified');                 // 저장된 OTP 정보 삭제
+    localStorage.removeItem('access_token');                // JWT 토큰 삭제
   };
 
   // 🎁 컨텍스트 값 제공 (상태 + 함수들)

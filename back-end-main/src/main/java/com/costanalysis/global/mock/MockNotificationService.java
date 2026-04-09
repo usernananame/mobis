@@ -1,6 +1,7 @@
 package com.costanalysis.global.mock;
 
 import com.costanalysis.domain.notification.dto.NotificationResponse;
+import com.costanalysis.domain.notification.entity.ActivityLog;
 import com.costanalysis.domain.notification.service.NotificationService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Profile;
@@ -86,6 +87,12 @@ public class MockNotificationService extends NotificationService {
         n.put("createdAt", OffsetDateTime.now());
         dataStore.getNotifications().put(id, n);
         log.debug("[MOCK] 알림 전송: userId={}, title={}", userId, title);
+    }
+
+    @Override
+    public Page<ActivityLog> activities(Long userId, Pageable pageable) {
+        // Mock: 빈 페이지 반환 (활동 로그는 mock 데이터에서 별도 저장하지 않음)
+        return new PageImpl<>(Collections.emptyList(), pageable, 0);
     }
 
     @Override
